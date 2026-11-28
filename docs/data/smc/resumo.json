@@ -19,22 +19,22 @@
  },
  "global_": {
   "todos": {
-   "trades": 619,
+   "trades": 617,
    "acerto": 25.8,
-   "r_medio": 0.09,
-   "r_total": 52.7
+   "r_medio": 0.08,
+   "r_total": 51.6
   },
   "score2": {
-   "trades": 619,
+   "trades": 617,
    "acerto": 25.8,
-   "r_medio": 0.09,
-   "r_total": 52.7
+   "r_medio": 0.08,
+   "r_total": 51.6
   },
   "score3": {
-   "trades": 362,
-   "acerto": 26.2,
+   "trades": 361,
+   "acerto": 26.3,
    "r_medio": 0.19,
-   "r_total": 69.2
+   "r_total": 70.2
   }
  },
  "por_acao": {
@@ -48,7 +48,20 @@
    }
   },
   "ALOS3": {
-   "ativos": [],
+   "ativos": [
+    {
+     "dir": "C",
+     "estado": "pendente",
+     "tipo": "CHoCH",
+     "score": 3,
+     "rr": 3.43,
+     "data": "2026-11-27",
+     "idade": 0,
+     "entrada": 26.41,
+     "stop": 25.44,
+     "alvo": 29.75
+    }
+   ],
    "stats": {
     "trades": 7,
     "acerto": 42.9,
@@ -86,10 +99,10 @@
   "ASAI3": {
    "ativos": [],
    "stats": {
-    "trades": 5,
-    "acerto": 40.0,
-    "r_medio": 0.44,
-    "r_total": 2.2
+    "trades": 4,
+    "acerto": 25.0,
+    "r_medio": 0.01,
+    "r_total": 0.0
    }
   },
   "AURA33": {
@@ -111,7 +124,20 @@
    }
   },
   "AXIA3": {
-   "ativos": [],
+   "ativos": [
+    {
+     "dir": "C",
+     "estado": "pendente",
+     "tipo": "CHoCH",
+     "score": 3,
+     "rr": 5.0,
+     "data": "2026-11-27",
+     "idade": 0,
+     "entrada": 46.66,
+     "stop": 45.71,
+     "alvo": 51.41
+    }
+   ],
    "stats": {
     "trades": 1,
     "acerto": 100.0,
@@ -135,12 +161,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 3,
-     "rr": 4.78,
+     "rr": 10.96,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 14.47,
      "stop": 14.11,
-     "alvo": 16.17
+     "alvo": 18.37
     }
    ],
    "stats": {
@@ -166,12 +192,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 3,
-     "rr": 2.1,
+     "rr": 3.56,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 13.01,
      "stop": 12.42,
-     "alvo": 14.25
+     "alvo": 15.11
     }
    ],
    "stats": {
@@ -278,12 +304,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 3,
-     "rr": 2.11,
+     "rr": 4.78,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 1.64,
      "stop": 1.55,
-     "alvo": 1.83
+     "alvo": 2.07
     }
    ],
    "stats": {
@@ -300,12 +326,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 2,
-     "rr": 2.13,
+     "rr": 5.72,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 43.72,
      "stop": 42.79,
-     "alvo": 45.7
+     "alvo": 49.05
     }
    ],
    "stats": {
@@ -322,12 +348,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 2,
-     "rr": 3.48,
+     "rr": 5.91,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 15.14,
      "stop": 14.87,
-     "alvo": 16.09
+     "alvo": 16.75
     }
    ],
    "stats": {
@@ -365,7 +391,20 @@
    }
   },
   "CURY3": {
-   "ativos": [],
+   "ativos": [
+    {
+     "dir": "C",
+     "estado": "pendente",
+     "tipo": "CHoCH",
+     "score": 3,
+     "rr": 3.24,
+     "data": "2026-11-27",
+     "idade": 0,
+     "entrada": 26.19,
+     "stop": 24.69,
+     "alvo": 31.03
+    }
+   ],
    "stats": {
     "trades": 8,
     "acerto": 25.0,
@@ -376,10 +415,10 @@
   "CXSE3": {
    "ativos": [],
    "stats": {
-    "trades": 10,
-    "acerto": 20.0,
-    "r_medio": -0.33,
-    "r_total": -3.3
+    "trades": 9,
+    "acerto": 22.2,
+    "r_medio": -0.26,
+    "r_total": -2.3
    }
   },
   "CYRE3": {
@@ -389,12 +428,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 3,
-     "rr": 1.65,
+     "rr": 3.98,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 19.44,
      "stop": 18.27,
-     "alvo": 21.37
+     "alvo": 24.08
     }
    ],
    "stats": {
@@ -411,12 +450,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 3,
-     "rr": 1.71,
+     "rr": 3.34,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 9.1,
      "stop": 8.58,
-     "alvo": 9.99
+     "alvo": 10.84
     }
    ],
    "stats": {
@@ -487,12 +526,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 3,
-     "rr": 2.12,
+     "rr": 5.9,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 9.45,
      "stop": 9.03,
-     "alvo": 10.33
+     "alvo": 11.9
     }
    ],
    "stats": {
@@ -518,12 +557,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 2,
-     "rr": 2.78,
+     "rr": 3.5,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 24.81,
      "stop": 24.2,
-     "alvo": 26.5
+     "alvo": 26.94
     }
    ],
    "stats": {
@@ -540,12 +579,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 2,
-     "rr": 1.85,
+     "rr": 3.75,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 10.66,
      "stop": 10.12,
-     "alvo": 11.66
+     "alvo": 12.68
     }
    ],
    "stats": {
@@ -556,7 +595,20 @@
    }
   },
   "GMAT3": {
-   "ativos": [],
+   "ativos": [
+    {
+     "dir": "C",
+     "estado": "pendente",
+     "tipo": "CHoCH",
+     "score": 3,
+     "rr": 2.08,
+     "data": "2026-11-27",
+     "idade": 0,
+     "entrada": 4.24,
+     "stop": 4.01,
+     "alvo": 4.72
+    }
+   ],
    "stats": {
     "trades": 6,
     "acerto": 33.3,
@@ -618,7 +670,7 @@
      "score": 2,
      "rr": 1.59,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 26.32,
      "stop": 25.81,
      "alvo": 27.14
@@ -638,12 +690,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 3,
-     "rr": 2.98,
+     "rr": 5.41,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 13.13,
      "stop": 12.84,
-     "alvo": 13.99
+     "alvo": 14.69
     }
    ],
    "stats": {
@@ -663,7 +715,20 @@
    }
   },
   "ITUB4": {
-   "ativos": [],
+   "ativos": [
+    {
+     "dir": "C",
+     "estado": "pendente",
+     "tipo": "CHoCH",
+     "score": 3,
+     "rr": 3.41,
+     "data": "2026-11-27",
+     "idade": 0,
+     "entrada": 40.77,
+     "stop": 39.59,
+     "alvo": 44.8
+    }
+   ],
    "stats": {
     "trades": 6,
     "acerto": 33.3,
@@ -690,7 +755,20 @@
    }
   },
   "LREN3": {
-   "ativos": [],
+   "ativos": [
+    {
+     "dir": "C",
+     "estado": "pendente",
+     "tipo": "CHoCH",
+     "score": 3,
+     "rr": 2.46,
+     "data": "2026-11-27",
+     "idade": 0,
+     "entrada": 9.59,
+     "stop": 9.04,
+     "alvo": 10.94
+    }
+   ],
    "stats": {
     "trades": 10,
     "acerto": 40.0,
@@ -714,12 +792,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 3,
-     "rr": 1.9,
+     "rr": 4.39,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 17.44,
      "stop": 16.58,
-     "alvo": 19.07
+     "alvo": 21.2
     }
    ],
    "stats": {
@@ -754,12 +832,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 2,
-     "rr": 2.27,
+     "rr": 6.02,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 5.99,
      "stop": 5.6,
-     "alvo": 6.87
+     "alvo": 8.32
     }
    ],
    "stats": {
@@ -776,12 +854,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 3,
-     "rr": 1.6,
+     "rr": 3.61,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 4.68,
      "stop": 4.26,
-     "alvo": 5.36
+     "alvo": 6.21
     }
    ],
    "stats": {
@@ -798,12 +876,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 3,
-     "rr": 2.07,
+     "rr": 5.06,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 26.89,
      "stop": 25.88,
-     "alvo": 28.99
+     "alvo": 32.01
     }
    ],
    "stats": {
@@ -919,12 +997,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 3,
-     "rr": 3.37,
+     "rr": 7.44,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 30.02,
      "stop": 28.73,
-     "alvo": 34.36
+     "alvo": 39.6
     }
    ],
    "stats": {
@@ -1004,12 +1082,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 2,
-     "rr": 2.93,
+     "rr": 5.6,
      "data": "2026-11-26",
-     "idade": 0,
+     "idade": 1,
      "entrada": 17.99,
      "stop": 17.13,
-     "alvo": 20.5
+     "alvo": 22.79
     }
    ],
    "stats": {
