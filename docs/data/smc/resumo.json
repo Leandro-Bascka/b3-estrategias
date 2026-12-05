@@ -19,22 +19,22 @@
  },
  "global_": {
   "todos": {
-   "trades": 617,
-   "acerto": 25.8,
+   "trades": 619,
+   "acerto": 25.7,
    "r_medio": 0.08,
-   "r_total": 51.6
+   "r_total": 49.5
   },
   "score2": {
-   "trades": 617,
-   "acerto": 25.8,
+   "trades": 619,
+   "acerto": 25.7,
    "r_medio": 0.08,
-   "r_total": 51.6
+   "r_total": 49.5
   },
   "score3": {
-   "trades": 361,
-   "acerto": 26.3,
+   "trades": 363,
+   "acerto": 26.2,
    "r_medio": 0.19,
-   "r_total": 70.2
+   "r_total": 68.1
   }
  },
  "por_acao": {
@@ -498,20 +498,7 @@
    }
   },
   "ITUB3": {
-   "ativos": [
-    {
-     "dir": "C",
-     "estado": "em_trade",
-     "tipo": "CHoCH",
-     "score": 3,
-     "rr": 2.91,
-     "data": "2026-11-30",
-     "idade": 3,
-     "entrada": 44.62,
-     "stop": 43.27,
-     "alvo": 48.54
-    }
-   ],
+   "ativos": [],
    "stats": {
     "trades": 2,
     "acerto": 0.0,
@@ -549,10 +536,10 @@
   "LREN3": {
    "ativos": [],
    "stats": {
-    "trades": 10,
-    "acerto": 40.0,
-    "r_medio": 0.06,
-    "r_total": 0.6
+    "trades": 11,
+    "acerto": 36.4,
+    "r_medio": -0.04,
+    "r_total": -0.5
    }
   },
   "MBRF3": {
@@ -720,10 +707,10 @@
   "RENT3": {
    "ativos": [],
    "stats": {
-    "trades": 8,
-    "acerto": 12.5,
-    "r_medio": -0.65,
-    "r_total": -5.2
+    "trades": 9,
+    "acerto": 11.1,
+    "r_medio": -0.69,
+    "r_total": -6.2
    }
   },
   "SANB11": {
