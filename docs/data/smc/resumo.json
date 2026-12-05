@@ -19,16 +19,16 @@
  },
  "global_": {
   "todos": {
-   "trades": 619,
-   "acerto": 25.7,
+   "trades": 617,
+   "acerto": 25.8,
    "r_medio": 0.08,
-   "r_total": 49.5
+   "r_total": 51.5
   },
   "score2": {
-   "trades": 619,
-   "acerto": 25.7,
+   "trades": 617,
+   "acerto": 25.8,
    "r_medio": 0.08,
-   "r_total": 49.5
+   "r_total": 51.5
   },
   "score3": {
    "trades": 363,
@@ -149,10 +149,10 @@
   "BBDC3": {
    "ativos": [],
    "stats": {
-    "trades": 7,
-    "acerto": 14.3,
-    "r_medio": -0.4,
-    "r_total": -2.8
+    "trades": 6,
+    "acerto": 16.7,
+    "r_medio": -0.3,
+    "r_total": -1.8
    }
   },
   "BBDC4": {
@@ -509,10 +509,10 @@
   "ITUB4": {
    "ativos": [],
    "stats": {
-    "trades": 6,
-    "acerto": 33.3,
-    "r_medio": 0.03,
-    "r_total": 0.2
+    "trades": 5,
+    "acerto": 40.0,
+    "r_medio": 0.23,
+    "r_total": 1.2
    }
   },
   "JHSF3": {
