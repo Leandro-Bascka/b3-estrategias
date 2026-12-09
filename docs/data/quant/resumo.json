@@ -16,32 +16,32 @@
  },
  "global_": {
   "todos": {
-   "trades": 299,
+   "trades": 301,
    "acerto": 44.5,
    "r_medio": 0.08,
-   "r_total": 23.6,
+   "r_total": 24.3,
    "ret_medio": 0.33
   },
   "treino": {
-   "trades": 216,
-   "acerto": 41.7,
-   "r_medio": -0.01,
-   "r_total": -1.9,
-   "ret_medio": 0.1
+   "trades": 217,
+   "acerto": 41.9,
+   "r_medio": -0.0,
+   "r_total": -0.1,
+   "ret_medio": 0.12
   },
   "teste": {
-   "trades": 83,
-   "acerto": 51.8,
-   "r_medio": 0.31,
-   "r_total": 25.4,
-   "ret_medio": 0.93
+   "trades": 84,
+   "acerto": 51.2,
+   "r_medio": 0.29,
+   "r_total": 24.4,
+   "ret_medio": 0.86
   },
   "quant": {
-   "trades": 83,
-   "acerto": 51.8,
-   "r_medio": 0.31,
-   "r_total": 25.4,
-   "ret_medio": 0.93
+   "trades": 84,
+   "acerto": 51.2,
+   "r_medio": 0.29,
+   "r_total": 24.4,
+   "ret_medio": 0.86
   }
  },
  "por_acao": {
@@ -143,11 +143,11 @@
      "estrategia": "quant",
      "score": 90,
      "rr": 2.0,
-     "data": "2026-12-04",
+     "data": "2026-12-07",
      "idade": 0,
-     "entrada": 29.43,
-     "stop": 27.93,
-     "alvo": 32.42
+     "entrada": 29.05,
+     "stop": 27.59,
+     "alvo": 31.97
     }
    ],
    "stats": {
@@ -164,13 +164,13 @@
      "dir": "C",
      "estado": "aguardar",
      "estrategia": "quant",
-     "score": 75,
+     "score": 85,
      "rr": 2.0,
-     "data": "2026-12-04",
+     "data": "2026-12-07",
      "idade": 0,
-     "entrada": 111.91,
-     "stop": 105.64,
-     "alvo": 124.44
+     "entrada": 112.91,
+     "stop": 106.55,
+     "alvo": 125.62
     }
    ],
    "stats": {
@@ -219,11 +219,11 @@
      "estrategia": "quant",
      "score": 80,
      "rr": 2.0,
-     "data": "2026-12-04",
+     "data": "2026-12-07",
      "idade": 0,
-     "entrada": 15.98,
-     "stop": 15.45,
-     "alvo": 17.05
+     "entrada": 16.25,
+     "stop": 15.73,
+     "alvo": 17.29
     }
    ],
    "stats": {
@@ -245,20 +245,7 @@
    }
   },
   "MGLU3": {
-   "ativos": [
-    {
-     "dir": "C",
-     "estado": "aguardar",
-     "estrategia": "quant",
-     "score": 90,
-     "rr": 2.0,
-     "data": "2026-12-04",
-     "idade": 0,
-     "entrada": 11.25,
-     "stop": 9.71,
-     "alvo": 14.33
-    }
-   ],
+   "ativos": [],
    "stats": {
     "trades": 1,
     "acerto": 0.0,
@@ -320,11 +307,11 @@
   "ENEV3": {
    "ativos": [],
    "stats": {
-    "trades": 2,
+    "trades": 3,
     "acerto": 0.0,
-    "r_medio": -1.04,
-    "r_total": -2.1,
-    "ret_medio": -4.42
+    "r_medio": -1.03,
+    "r_total": -3.1,
+    "ret_medio": -4.74
    }
   },
   "CSMG3": {
@@ -338,23 +325,26 @@
    }
   },
   "RDOR3": {
-   "ativos": [],
+   "ativos": [
+    {
+     "dir": "C",
+     "estado": "aguardar",
+     "estrategia": "quant",
+     "score": 90,
+     "rr": 2.0,
+     "data": "2026-12-07",
+     "idade": 0,
+     "entrada": 39.46,
+     "stop": 37.29,
+     "alvo": 43.79
+    }
+   ],
    "stats": {
     "trades": 1,
     "acerto": 100.0,
     "r_medio": 1.84,
     "r_total": 1.8,
     "ret_medio": 6.83
-   }
-  },
-  "LREN3": {
-   "ativos": [],
-   "stats": {
-    "trades": 1,
-    "acerto": 0.0,
-    "r_medio": -1.03,
-    "r_total": -1.0,
-    "ret_medio": -5.65
    }
   },
   "BBSE3": {
@@ -365,6 +355,16 @@
     "r_medio": 1.8,
     "r_total": 1.8,
     "ret_medio": 5.35
+   }
+  },
+  "LREN3": {
+   "ativos": [],
+   "stats": {
+    "trades": 1,
+    "acerto": 0.0,
+    "r_medio": -1.03,
+    "r_total": -1.0,
+    "ret_medio": -5.65
    }
   },
   "GGBR4": {
@@ -385,11 +385,11 @@
      "estrategia": "quant",
      "score": 90,
      "rr": 2.0,
-     "data": "2026-12-04",
+     "data": "2026-12-07",
      "idade": 0,
-     "entrada": 17.15,
-     "stop": 16.17,
-     "alvo": 19.11
+     "entrada": 16.94,
+     "stop": 15.96,
+     "alvo": 18.9
     }
    ],
    "stats": {
@@ -398,16 +398,6 @@
     "r_medio": -0.56,
     "r_total": -1.1,
     "ret_medio": -3.32
-   }
-  },
-  "CYRE3": {
-   "ativos": [],
-   "stats": {
-    "trades": 1,
-    "acerto": 0.0,
-    "r_medio": -6.72,
-    "r_total": -6.7,
-    "ret_medio": -48.53
    }
   },
   "ENGI11": {
@@ -420,14 +410,14 @@
     "ret_medio": 2.96
    }
   },
-  "SMFT3": {
+  "CYRE3": {
    "ativos": [],
    "stats": {
     "trades": 1,
     "acerto": 0.0,
-    "r_medio": -1.04,
-    "r_total": -1.0,
-    "ret_medio": -4.13
+    "r_medio": -6.72,
+    "r_total": -6.7,
+    "ret_medio": -48.53
    }
   },
   "RAIL3": {
@@ -440,8 +430,31 @@
     "ret_medio": 13.76
    }
   },
-  "ALOS3": {
+  "SMFT3": {
    "ativos": [],
+   "stats": {
+    "trades": 1,
+    "acerto": 0.0,
+    "r_medio": -1.04,
+    "r_total": -1.0,
+    "ret_medio": -4.13
+   }
+  },
+  "ALOS3": {
+   "ativos": [
+    {
+     "dir": "C",
+     "estado": "aguardar",
+     "estrategia": "quant",
+     "score": 80,
+     "rr": 2.0,
+     "data": "2026-12-07",
+     "idade": 0,
+     "entrada": 28.22,
+     "stop": 26.59,
+     "alvo": 31.47
+    }
+   ],
    "stats": {
     "trades": 1,
     "acerto": 100.0,
@@ -468,11 +481,11 @@
      "estrategia": "quant",
      "score": 75,
      "rr": 2.0,
-     "data": "2026-12-04",
+     "data": "2026-12-07",
      "idade": 0,
-     "entrada": 35.24,
-     "stop": 33.69,
-     "alvo": 38.34
+     "entrada": 35.12,
+     "stop": 33.6,
+     "alvo": 38.16
     }
    ],
    "stats": {
@@ -493,16 +506,6 @@
     "ret_medio": 5.49
    }
   },
-  "MULT3": {
-   "ativos": [],
-   "stats": {
-    "trades": 2,
-    "acerto": 100.0,
-    "r_medio": 2.44,
-    "r_total": 4.9,
-    "ret_medio": 9.94
-   }
-  },
   "TOTS3": {
    "ativos": [],
    "stats": {
@@ -513,6 +516,16 @@
     "ret_medio": null
    }
   },
+  "MULT3": {
+   "ativos": [],
+   "stats": {
+    "trades": 2,
+    "acerto": 100.0,
+    "r_medio": 2.44,
+    "r_total": 4.9,
+    "ret_medio": 9.94
+   }
+  },
   "ASAI3": {
    "ativos": [
     {
@@ -521,11 +534,11 @@
      "estrategia": "quant",
      "score": 90,
      "rr": 2.0,
-     "data": "2026-12-04",
+     "data": "2026-12-07",
      "idade": 0,
-     "entrada": 11.04,
-     "stop": 10.19,
-     "alvo": 12.75
+     "entrada": 10.89,
+     "stop": 10.04,
+     "alvo": 12.59
     }
    ],
    "stats": {
@@ -554,13 +567,23 @@
      "estrategia": "quant",
      "score": 80,
      "rr": 2.0,
-     "data": "2026-12-04",
+     "data": "2026-12-07",
      "idade": 0,
-     "entrada": 11.3,
-     "stop": 10.89,
-     "alvo": 12.11
+     "entrada": 11.28,
+     "stop": 10.88,
+     "alvo": 12.09
     }
    ],
+   "stats": {
+    "trades": 0,
+    "acerto": null,
+    "r_medio": null,
+    "r_total": 0.0,
+    "ret_medio": null
+   }
+  },
+  "ISAE4": {
+   "ativos": [],
    "stats": {
     "trades": 0,
     "acerto": null,
@@ -579,26 +602,6 @@
     "ret_medio": 3.16
    }
   },
-  "ISAE4": {
-   "ativos": [],
-   "stats": {
-    "trades": 0,
-    "acerto": null,
-    "r_medio": null,
-    "r_total": 0.0,
-    "ret_medio": null
-   }
-  },
-  "MOVI3": {
-   "ativos": [],
-   "stats": {
-    "trades": 1,
-    "acerto": 0.0,
-    "r_medio": -0.1,
-    "r_total": -0.1,
-    "ret_medio": -0.91
-   }
-  },
   "CSAN3": {
    "ativos": [],
    "stats": {
@@ -615,13 +618,13 @@
      "dir": "C",
      "estado": "aguardar",
      "estrategia": "quant",
-     "score": 75,
+     "score": 85,
      "rr": 2.0,
-     "data": "2026-12-04",
+     "data": "2026-12-07",
      "idade": 0,
-     "entrada": 11.38,
-     "stop": 10.7,
-     "alvo": 12.74
+     "entrada": 11.53,
+     "stop": 10.87,
+     "alvo": 12.85
     }
    ],
    "stats": {
@@ -630,6 +633,16 @@
     "r_medio": 0.88,
     "r_total": 2.6,
     "ret_medio": 2.83
+   }
+  },
+  "MOVI3": {
+   "ativos": [],
+   "stats": {
+    "trades": 1,
+    "acerto": 0.0,
+    "r_medio": -0.1,
+    "r_total": -0.1,
+    "ret_medio": -0.91
    }
   },
   "CURY3": {
@@ -650,13 +663,23 @@
      "estrategia": "quant",
      "score": 90,
      "rr": 2.0,
-     "data": "2026-12-04",
+     "data": "2026-12-07",
      "idade": 0,
-     "entrada": 23.67,
-     "stop": 22.39,
-     "alvo": 26.23
+     "entrada": 23.57,
+     "stop": 22.25,
+     "alvo": 26.21
     }
    ],
+   "stats": {
+    "trades": 0,
+    "acerto": null,
+    "r_medio": null,
+    "r_total": 0.0,
+    "ret_medio": null
+   }
+  },
+  "DIRR3": {
+   "ativos": [],
    "stats": {
     "trades": 0,
     "acerto": null,
@@ -675,16 +698,6 @@
     "ret_medio": 10.55
    }
   },
-  "DIRR3": {
-   "ativos": [],
-   "stats": {
-    "trades": 0,
-    "acerto": null,
-    "r_medio": null,
-    "r_total": 0.0,
-    "ret_medio": null
-   }
-  },
   "IGTI11": {
    "ativos": [],
    "stats": {
@@ -695,16 +708,6 @@
     "ret_medio": 7.66
    }
   },
-  "SANB11": {
-   "ativos": [],
-   "stats": {
-    "trades": 1,
-    "acerto": 0.0,
-    "r_medio": -1.04,
-    "r_total": -1.0,
-    "ret_medio": -3.82
-   }
-  },
   "PSSA3": {
    "ativos": [],
    "stats": {
@@ -713,6 +716,16 @@
     "r_medio": 1.64,
     "r_total": 3.3,
     "ret_medio": 5.78
+   }
+  },
+  "SANB11": {
+   "ativos": [],
+   "stats": {
+    "trades": 1,
+    "acerto": 0.0,
+    "r_medio": -1.04,
+    "r_total": -1.0,
+    "ret_medio": -3.82
    }
   },
   "CEAB3": {
@@ -751,13 +764,13 @@
      "dir": "C",
      "estado": "aguardar",
      "estrategia": "quant",
-     "score": 90,
+     "score": 80,
      "rr": 2.0,
-     "data": "2026-12-04",
+     "data": "2026-12-07",
      "idade": 0,
-     "entrada": 137.99,
-     "stop": 125.35,
-     "alvo": 163.27
+     "entrada": 138.4,
+     "stop": 126.02,
+     "alvo": 163.17
     }
    ],
    "stats": {
@@ -766,16 +779,6 @@
     "r_medio": 1.93,
     "r_total": 1.9,
     "ret_medio": 16.05
-   }
-  },
-  "KLBN11": {
-   "ativos": [],
-   "stats": {
-    "trades": 0,
-    "acerto": null,
-    "r_medio": null,
-    "r_total": 0.0,
-    "ret_medio": null
    }
   },
   "ITUB3": {
@@ -788,6 +791,16 @@
     "ret_medio": 5.62
    }
   },
+  "KLBN11": {
+   "ativos": [],
+   "stats": {
+    "trades": 0,
+    "acerto": null,
+    "r_medio": null,
+    "r_total": 0.0,
+    "ret_medio": null
+   }
+  },
   "TEND3": {
    "ativos": [],
    "stats": {
@@ -796,6 +809,16 @@
     "r_medio": 0.54,
     "r_total": 1.6,
     "ret_medio": 2.69
+   }
+  },
+  "MBRF3": {
+   "ativos": [],
+   "stats": {
+    "trades": 1,
+    "acerto": 0.0,
+    "r_medio": -1.55,
+    "r_total": -1.6,
+    "ret_medio": -8.37
    }
   },
   "VAMO3": {
@@ -818,17 +841,40 @@
     "ret_medio": null
    }
   },
-  "MBRF3": {
-   "ativos": [],
+  "SAUD3": {
+   "ativos": [
+    {
+     "dir": "C",
+     "estado": "aguardar",
+     "estrategia": "quant",
+     "score": 65,
+     "rr": 2.0,
+     "data": "2026-12-07",
+     "idade": 0,
+     "entrada": 16.74,
+     "stop": 15.77,
+     "alvo": 18.67
+    }
+   ],
    "stats": {
-    "trades": 1,
+    "trades": 3,
     "acerto": 0.0,
-    "r_medio": -1.55,
-    "r_total": -1.6,
-    "ret_medio": -8.37
+    "r_medio": -1.03,
+    "r_total": -3.1,
+    "ret_medio": -4.71
    }
   },
   "TAEE11": {
+   "ativos": [],
+   "stats": {
+    "trades": 0,
+    "acerto": null,
+    "r_medio": null,
+    "r_total": 0.0,
+    "ret_medio": null
+   }
+  },
+  "POMO4": {
    "ativos": [],
    "stats": {
     "trades": 0,
@@ -844,48 +890,15 @@
      "dir": "C",
      "estado": "aguardar",
      "estrategia": "quant",
-     "score": 100,
+     "score": 90,
      "rr": 2.0,
-     "data": "2026-12-04",
+     "data": "2026-12-07",
      "idade": 0,
-     "entrada": 24.22,
-     "stop": 22.83,
-     "alvo": 27.0
+     "entrada": 24.18,
+     "stop": 22.79,
+     "alvo": 26.95
     }
    ],
-   "stats": {
-    "trades": 0,
-    "acerto": null,
-    "r_medio": null,
-    "r_total": 0.0,
-    "ret_medio": null
-   }
-  },
-  "SAUD3": {
-   "ativos": [
-    {
-     "dir": "C",
-     "estado": "aguardar",
-     "estrategia": "quant",
-     "score": 75,
-     "rr": 2.0,
-     "data": "2026-12-04",
-     "idade": 0,
-     "entrada": 16.03,
-     "stop": 15.05,
-     "alvo": 18.0
-    }
-   ],
-   "stats": {
-    "trades": 3,
-    "acerto": 0.0,
-    "r_medio": -1.03,
-    "r_total": -3.1,
-    "ret_medio": -4.71
-   }
-  },
-  "POMO4": {
-   "ativos": [],
    "stats": {
     "trades": 0,
     "acerto": null,
@@ -904,6 +917,16 @@
     "ret_medio": -2.03
    }
   },
+  "BRAP4": {
+   "ativos": [],
+   "stats": {
+    "trades": 0,
+    "acerto": null,
+    "r_medio": null,
+    "r_total": 0.0,
+    "ret_medio": null
+   }
+  },
   "GGPS3": {
    "ativos": [],
    "stats": {
@@ -914,7 +937,7 @@
     "ret_medio": -3.68
    }
   },
-  "BRAP4": {
+  "HAPV3": {
    "ativos": [],
    "stats": {
     "trades": 0,
@@ -944,14 +967,14 @@
     "ret_medio": -5.38
    }
   },
-  "HAPV3": {
+  "USIM5": {
    "ativos": [],
    "stats": {
-    "trades": 0,
-    "acerto": null,
-    "r_medio": null,
-    "r_total": 0.0,
-    "ret_medio": null
+    "trades": 2,
+    "acerto": 50.0,
+    "r_medio": 0.43,
+    "r_total": 0.9,
+    "ret_medio": 3.02
    }
   },
   "AZZA3": {
@@ -964,16 +987,6 @@
     "ret_medio": null
    }
   },
-  "USIM5": {
-   "ativos": [],
-   "stats": {
-    "trades": 2,
-    "acerto": 50.0,
-    "r_medio": 0.43,
-    "r_total": 0.9,
-    "ret_medio": 3.02
-   }
-  },
   "BEEF3": {
    "ativos": [],
    "stats": {
@@ -984,16 +997,6 @@
     "ret_medio": -4.85
    }
   },
-  "SIMH3": {
-   "ativos": [],
-   "stats": {
-    "trades": 1,
-    "acerto": 100.0,
-    "r_medio": 1.0,
-    "r_total": 1.0,
-    "ret_medio": 7.88
-   }
-  },
   "SAPR11": {
    "ativos": [],
    "stats": {
@@ -1002,6 +1005,16 @@
     "r_medio": null,
     "r_total": 0.0,
     "ret_medio": null
+   }
+  },
+  "SIMH3": {
+   "ativos": [],
+   "stats": {
+    "trades": 1,
+    "acerto": 100.0,
+    "r_medio": 1.0,
+    "r_total": 1.0,
+    "ret_medio": 7.88
    }
   }
  }
