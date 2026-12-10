@@ -19,22 +19,22 @@
  },
  "global_": {
   "todos": {
-   "trades": 617,
-   "acerto": 25.8,
+   "trades": 626,
+   "acerto": 25.6,
    "r_medio": 0.08,
-   "r_total": 51.5
+   "r_total": 51.0
   },
   "score2": {
-   "trades": 617,
-   "acerto": 25.8,
+   "trades": 626,
+   "acerto": 25.6,
    "r_medio": 0.08,
-   "r_total": 51.5
+   "r_total": 51.0
   },
   "score3": {
-   "trades": 363,
-   "acerto": 26.2,
-   "r_medio": 0.19,
-   "r_total": 68.1
+   "trades": 368,
+   "acerto": 25.8,
+   "r_medio": 0.18,
+   "r_total": 67.2
   }
  },
  "por_acao": {
@@ -209,6 +209,15 @@
     "r_total": 3.4
    }
   },
+  "BRSR6": {
+   "ativos": [],
+   "stats": {
+    "trades": 6,
+    "acerto": 50.0,
+    "r_medio": 1.0,
+    "r_total": 6.0
+   }
+  },
   "CBAV3": {
    "ativos": [],
    "stats": {
@@ -257,19 +266,19 @@
   "CPFE3": {
    "ativos": [],
    "stats": {
-    "trades": 3,
+    "trades": 4,
     "acerto": 0.0,
     "r_medio": -1.0,
-    "r_total": -3.0
+    "r_total": -4.0
    }
   },
   "CPLE3": {
    "ativos": [],
    "stats": {
-    "trades": 5,
-    "acerto": 20.0,
-    "r_medio": -0.46,
-    "r_total": -2.3
+    "trades": 6,
+    "acerto": 16.7,
+    "r_medio": -0.55,
+    "r_total": -3.3
    }
   },
   "CSAN3": {
@@ -302,10 +311,10 @@
   "CURY3": {
    "ativos": [],
    "stats": {
-    "trades": 8,
-    "acerto": 25.0,
-    "r_medio": -0.17,
-    "r_total": -1.4
+    "trades": 9,
+    "acerto": 22.2,
+    "r_medio": -0.27,
+    "r_total": -2.4
    }
   },
   "CXSE3": {
@@ -329,10 +338,10 @@
   "DIRR3": {
    "ativos": [],
    "stats": {
-    "trades": 7,
-    "acerto": 28.6,
-    "r_medio": 0.1,
-    "r_total": 0.7
+    "trades": 8,
+    "acerto": 25.0,
+    "r_medio": -0.04,
+    "r_total": -0.3
    }
   },
   "ECOR3": {
@@ -419,19 +428,10 @@
   "GGPS3": {
    "ativos": [],
    "stats": {
-    "trades": 2,
+    "trades": 3,
     "acerto": 0.0,
     "r_medio": -1.0,
-    "r_total": -2.0
-   }
-  },
-  "GMAT3": {
-   "ativos": [],
-   "stats": {
-    "trades": 6,
-    "acerto": 33.3,
-    "r_medio": -0.46,
-    "r_total": -2.8
+    "r_total": -3.0
    }
   },
   "GOAU4": {
@@ -482,37 +482,37 @@
   "ISAE4": {
    "ativos": [],
    "stats": {
-    "trades": 9,
+    "trades": 10,
     "acerto": 0.0,
     "r_medio": -1.0,
-    "r_total": -9.0
+    "r_total": -10.0
    }
   },
   "ITSA4": {
    "ativos": [],
    "stats": {
-    "trades": 4,
-    "acerto": 50.0,
-    "r_medio": 0.96,
-    "r_total": 3.9
+    "trades": 5,
+    "acerto": 40.0,
+    "r_medio": 0.57,
+    "r_total": 2.9
    }
   },
   "ITUB3": {
    "ativos": [],
    "stats": {
-    "trades": 2,
+    "trades": 3,
     "acerto": 0.0,
     "r_medio": -1.0,
-    "r_total": -2.0
+    "r_total": -3.0
    }
   },
   "ITUB4": {
    "ativos": [],
    "stats": {
-    "trades": 5,
-    "acerto": 40.0,
-    "r_medio": 0.23,
-    "r_total": 1.2
+    "trades": 6,
+    "acerto": 33.3,
+    "r_medio": -0.02,
+    "r_total": -0.1
    }
   },
   "JHSF3": {
@@ -666,12 +666,12 @@
      "estado": "pendente",
      "tipo": "BOS",
      "score": 2,
-     "rr": 4.12,
+     "rr": 4.27,
      "data": "2026-12-07",
-     "idade": 0,
+     "idade": 2,
      "entrada": 63.56,
      "stop": 64.98,
-     "alvo": 57.72
+     "alvo": 57.5
     }
    ],
    "stats": {
