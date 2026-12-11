@@ -579,7 +579,20 @@
    }
   },
   "MOVI3": {
-   "ativos": [],
+   "ativos": [
+    {
+     "dir": "V",
+     "estado": "pendente",
+     "tipo": "CHoCH",
+     "score": 3,
+     "rr": 2.35,
+     "data": "2026-12-10",
+     "idade": 0,
+     "entrada": 6.46,
+     "stop": 6.91,
+     "alvo": 5.4
+    }
+   ],
    "stats": {
     "trades": 3,
     "acerto": 66.7,
@@ -668,7 +681,7 @@
      "score": 2,
      "rr": 4.27,
      "data": "2026-12-07",
-     "idade": 2,
+     "idade": 3,
      "entrada": 63.56,
      "stop": 64.98,
      "alvo": 57.5
