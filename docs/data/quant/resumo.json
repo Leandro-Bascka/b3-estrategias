@@ -16,18 +16,18 @@
  },
  "global_": {
   "todos": {
-   "trades": 296,
-   "acerto": 44.6,
-   "r_medio": 0.08,
-   "r_total": 23.8,
-   "ret_medio": 0.36
+   "trades": 299,
+   "acerto": 43.8,
+   "r_medio": 0.06,
+   "r_total": 17.9,
+   "ret_medio": 0.27
   },
   "treino": {
-   "trades": 210,
-   "acerto": 42.4,
-   "r_medio": 0.0,
-   "r_total": 0.9,
-   "ret_medio": 0.2
+   "trades": 213,
+   "acerto": 41.3,
+   "r_medio": -0.02,
+   "r_total": -5.1,
+   "ret_medio": 0.08
   },
   "teste": {
    "trades": 86,
