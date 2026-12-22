@@ -19,22 +19,22 @@
  },
  "global_": {
   "todos": {
-   "trades": 622,
-   "acerto": 25.2,
-   "r_medio": 0.05,
-   "r_total": 33.2
+   "trades": 629,
+   "acerto": 24.8,
+   "r_medio": -0.1,
+   "r_total": -63.2
   },
   "score2": {
-   "trades": 622,
-   "acerto": 25.2,
-   "r_medio": 0.05,
-   "r_total": 33.2
+   "trades": 629,
+   "acerto": 24.8,
+   "r_medio": -0.1,
+   "r_total": -63.2
   },
   "score3": {
-   "trades": 365,
-   "acerto": 24.9,
-   "r_medio": 0.12,
-   "r_total": 45.0
+   "trades": 370,
+   "acerto": 24.6,
+   "r_medio": -0.08,
+   "r_total": -30.8
   }
  },
  "por_acao": {
@@ -95,10 +95,10 @@
   "AXIA3": {
    "ativos": [],
    "stats": {
-    "trades": 1,
-    "acerto": 100.0,
-    "r_medio": 4.62,
-    "r_total": 4.6
+    "trades": 2,
+    "acerto": 50.0,
+    "r_medio": -22.24,
+    "r_total": -44.5
    }
   },
   "AZZA3": {
@@ -230,10 +230,10 @@
   "CMIN3": {
    "ativos": [],
    "stats": {
-    "trades": 9,
-    "acerto": 44.4,
-    "r_medio": 0.63,
-    "r_total": 5.7
+    "trades": 10,
+    "acerto": 40.0,
+    "r_medio": -1.09,
+    "r_total": -10.9
    }
   },
   "COGN3": {
@@ -311,10 +311,10 @@
   "CYRE3": {
    "ativos": [],
    "stats": {
-    "trades": 5,
-    "acerto": 20.0,
-    "r_medio": 0.19,
-    "r_total": 0.9
+    "trades": 6,
+    "acerto": 16.7,
+    "r_medio": -2.62,
+    "r_total": -15.7
    }
   },
   "DIRR3": {
@@ -387,19 +387,19 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 3,
-     "rr": 1.6,
+     "rr": 40.68,
      "data": "2026-12-18",
-     "idade": 0,
+     "idade": 1,
      "entrada": 9.68,
      "stop": 9.92,
-     "alvo": 9.3
+     "alvo": 0.0
     }
    ],
    "stats": {
-    "trades": 6,
-    "acerto": 16.7,
-    "r_medio": 0.15,
-    "r_total": 0.9
+    "trades": 7,
+    "acerto": 14.3,
+    "r_medio": -3.13,
+    "r_total": -21.9
    }
   },
   "FLRY3": {
@@ -427,15 +427,6 @@
     "acerto": 0.0,
     "r_medio": -1.0,
     "r_total": -3.0
-   }
-  },
-  "GMAT3": {
-   "ativos": [],
-   "stats": {
-    "trades": 7,
-    "acerto": 28.6,
-    "r_medio": -0.54,
-    "r_total": -3.8
    }
   },
   "GOAU4": {
@@ -486,10 +477,10 @@
   "IRBR3": {
    "ativos": [],
    "stats": {
-    "trades": 8,
-    "acerto": 12.5,
-    "r_medio": -0.35,
-    "r_total": -2.8
+    "trades": 9,
+    "acerto": 22.2,
+    "r_medio": 1.37,
+    "r_total": 12.3
    }
   },
   "ISAE4": {
@@ -571,12 +562,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 3,
-     "rr": 2.01,
+     "rr": 17.49,
      "data": "2026-12-18",
-     "idade": 0,
+     "idade": 1,
      "entrada": 18.13,
      "stop": 19.17,
-     "alvo": 16.05
+     "alvo": 0.0
     }
    ],
    "stats": {
@@ -647,6 +638,15 @@
     "acerto": 40.0,
     "r_medio": 0.37,
     "r_total": 3.7
+   }
+  },
+  "PCAR3": {
+   "ativos": [],
+   "stats": {
+    "trades": 9,
+    "acerto": 0.0,
+    "r_medio": -1.13,
+    "r_total": -10.2
    }
   },
   "PETR3": {
@@ -791,12 +791,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 3,
-     "rr": 1.9,
+     "rr": 9.69,
      "data": "2026-12-17",
-     "idade": 1,
+     "idade": 2,
      "entrada": 6.27,
      "stop": 6.92,
-     "alvo": 5.04
+     "alvo": 0.0
     }
    ],
    "stats": {
@@ -879,20 +879,7 @@
    }
   },
   "UGPA3": {
-   "ativos": [
-    {
-     "dir": "C",
-     "estado": "pendente",
-     "tipo": "CHoCH",
-     "score": 2,
-     "rr": 2.08,
-     "data": "2026-12-17",
-     "idade": 1,
-     "entrada": 31.03,
-     "stop": 30.33,
-     "alvo": 32.48
-    }
-   ],
+   "ativos": [],
    "stats": {
     "trades": 8,
     "acerto": 37.5,
