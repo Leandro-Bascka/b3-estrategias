@@ -1,884 +1,884 @@
 [
  {
   "acao": "PETR4",
-  "liquidez": 2520820000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 41.57,
-  "variacao_dia_pct": 2.16,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 2492260000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 40.8,
+  "variacao_dia_pct": -1.85,
+  "volume": 27720100,
+  "linhas": 1250
  },
  {
   "acao": "VALE3",
-  "liquidez": 1530270000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 55.75,
-  "variacao_dia_pct": 1.33,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 1488300000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 54.94,
+  "variacao_dia_pct": -1.45,
+  "volume": 13767900,
+  "linhas": 1250
  },
  {
   "acao": "ITUB4",
-  "liquidez": 1336780000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 39.17,
-  "variacao_dia_pct": 2.03,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "BPAC11",
-  "liquidez": 1072590000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 55.2,
-  "variacao_dia_pct": 1.94,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 1325130000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 38.86,
+  "variacao_dia_pct": -0.79,
+  "volume": 19542200,
+  "linhas": 1250
  },
  {
   "acao": "BBDC4",
-  "liquidez": 1068740000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 14.2,
-  "variacao_dia_pct": 0.0,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 1062680000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 14.06,
+  "variacao_dia_pct": -0.99,
+  "volume": 45639600,
+  "linhas": 1250
+ },
+ {
+  "acao": "BPAC11",
+  "liquidez": 1061970000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 54.25,
+  "variacao_dia_pct": -1.72,
+  "volume": 5786300,
+  "linhas": 1250
  },
  {
   "acao": "BBAS3",
-  "liquidez": 976802000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 14.93,
-  "variacao_dia_pct": -1.32,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 970544000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 14.5,
+  "variacao_dia_pct": -2.88,
+  "volume": 28493400,
+  "linhas": 1250
  },
  {
   "acao": "B3SA3",
-  "liquidez": 867475000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 15.4,
-  "variacao_dia_pct": 1.12,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 847072000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 15.31,
+  "variacao_dia_pct": -0.58,
+  "volume": 34975800,
+  "linhas": 1250
  },
  {
   "acao": "AXIA3",
-  "liquidez": 760053000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 49.97,
-  "variacao_dia_pct": 3.2,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 762767000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 49.1,
+  "variacao_dia_pct": -1.74,
+  "volume": 14003500,
+  "linhas": 1250
  },
  {
   "acao": "PETR3",
-  "liquidez": 722674000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 46.8,
-  "variacao_dia_pct": 2.05,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 718414000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 46.25,
+  "variacao_dia_pct": -1.18,
+  "volume": 9549200,
+  "linhas": 1250
  },
  {
   "acao": "EMBJ3",
-  "liquidez": 716113000.0,
-  "ultimo_pregao": "2026-12-21",
+  "liquidez": 712412000.0,
+  "ultimo_pregao": "2026-12-22",
   "fechamento": 111.65,
   "variacao_dia_pct": 0.0,
-  "volume": 0,
-  "linhas": 1249
+  "volume": 3924500,
+  "linhas": 1250
  },
  {
   "acao": "SBSP3",
-  "liquidez": 675027000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 27.92,
-  "variacao_dia_pct": 0.9,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 671450000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 27.4,
+  "variacao_dia_pct": -1.86,
+  "volume": 13702000,
+  "linhas": 1250
  },
  {
   "acao": "ABEV3",
-  "liquidez": 647177000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 15.04,
-  "variacao_dia_pct": 1.08,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "WEGE3",
-  "liquidez": 589973000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 47.64,
-  "variacao_dia_pct": 0.7,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 647140000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 14.89,
+  "variacao_dia_pct": -1.0,
+  "volume": 24394100,
+  "linhas": 1250
  },
  {
   "acao": "PRIO3",
-  "liquidez": 585984000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 55.85,
-  "variacao_dia_pct": 0.9,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 579397000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 56.75,
+  "variacao_dia_pct": 1.61,
+  "volume": 5162800,
+  "linhas": 1250
+ },
+ {
+  "acao": "WEGE3",
+  "liquidez": 579023000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 46.93,
+  "variacao_dia_pct": -1.49,
+  "volume": 7799500,
+  "linhas": 1250
  },
  {
   "acao": "EQTL3",
-  "liquidez": 553384000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 35.57,
-  "variacao_dia_pct": 1.92,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 542716000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 34.92,
+  "variacao_dia_pct": -1.83,
+  "volume": 6054500,
+  "linhas": 1250
  },
  {
   "acao": "RENT3",
-  "liquidez": 492108000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 29.07,
-  "variacao_dia_pct": 1.93,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 484543000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 29.02,
+  "variacao_dia_pct": -0.17,
+  "volume": 8764500,
+  "linhas": 1250
  },
  {
   "acao": "SUZB3",
-  "liquidez": 476428000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 47.87,
-  "variacao_dia_pct": 0.78,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 474586000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 47.67,
+  "variacao_dia_pct": -0.42,
+  "volume": 3683700,
+  "linhas": 1250
  },
  {
   "acao": "MGLU3",
-  "liquidez": 462965000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 8.83,
-  "variacao_dia_pct": -1.34,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 454570000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 8.68,
+  "variacao_dia_pct": -1.7,
+  "volume": 28485300,
+  "linhas": 1250
  },
  {
   "acao": "ITSA4",
-  "liquidez": 405001000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 12.89,
-  "variacao_dia_pct": 1.66,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 394727000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 12.7,
+  "variacao_dia_pct": -1.47,
+  "volume": 23412600,
+  "linhas": 1250
  },
  {
   "acao": "VBBR3",
-  "liquidez": 397399000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 32.43,
-  "variacao_dia_pct": 1.57,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 392845000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 32.1,
+  "variacao_dia_pct": -1.02,
+  "volume": 10859400,
+  "linhas": 1250
  },
  {
   "acao": "CPLE3",
-  "liquidez": 361017000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 15.19,
-  "variacao_dia_pct": 2.08,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 360566000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 15.06,
+  "variacao_dia_pct": -0.86,
+  "volume": 14438400,
+  "linhas": 1250
  },
  {
   "acao": "UGPA3",
-  "liquidez": 343429000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 32.1,
-  "variacao_dia_pct": 1.74,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 334163000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 32.28,
+  "variacao_dia_pct": 0.56,
+  "volume": 3724000,
+  "linhas": 1250
  },
  {
   "acao": "ENEV3",
-  "liquidez": 338665000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 27.44,
-  "variacao_dia_pct": 2.16,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 333687000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 27.09,
+  "variacao_dia_pct": -1.28,
+  "volume": 8840400,
+  "linhas": 1250
  },
  {
   "acao": "CSMG3",
-  "liquidez": 331193000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 60.86,
-  "variacao_dia_pct": 3.07,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 331788000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 60.45,
+  "variacao_dia_pct": -0.67,
+  "volume": 6026400,
+  "linhas": 1250
  },
  {
   "acao": "GGBR4",
-  "liquidez": 314314000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 24.49,
-  "variacao_dia_pct": 0.74,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "RDOR3",
-  "liquidez": 309390000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 36.85,
-  "variacao_dia_pct": 1.94,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 311685000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 24.55,
+  "variacao_dia_pct": 0.24,
+  "volume": 4041200,
+  "linhas": 1250
  },
  {
   "acao": "MOTV3",
-  "liquidez": 307827000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 15.87,
-  "variacao_dia_pct": 1.08,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 304289000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 15.52,
+  "variacao_dia_pct": -2.21,
+  "volume": 9529800,
+  "linhas": 1250
+ },
+ {
+  "acao": "RDOR3",
+  "liquidez": 303122000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 36.36,
+  "variacao_dia_pct": -1.33,
+  "volume": 2867200,
+  "linhas": 1250
  },
  {
   "acao": "BBSE3",
-  "liquidez": 289274000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 36.0,
-  "variacao_dia_pct": 0.42,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 283890000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 35.82,
+  "variacao_dia_pct": -0.5,
+  "volume": 2516500,
+  "linhas": 1250
  },
  {
   "acao": "LREN3",
-  "liquidez": 272986000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 9.03,
-  "variacao_dia_pct": 0.89,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 270938000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 8.8,
+  "variacao_dia_pct": -2.55,
+  "volume": 13919500,
+  "linhas": 1250
  },
  {
   "acao": "ENGI11",
-  "liquidez": 265369000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 50.63,
-  "variacao_dia_pct": 1.0,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 263674000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 49.68,
+  "variacao_dia_pct": -1.88,
+  "volume": 3102700,
+  "linhas": 1250
  },
  {
   "acao": "RAIL3",
-  "liquidez": 249120000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 15.79,
-  "variacao_dia_pct": -0.32,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 248855000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 15.68,
+  "variacao_dia_pct": -0.7,
+  "volume": 8537400,
+  "linhas": 1250
  },
  {
   "acao": "RADL3",
-  "liquidez": 241902000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 16.07,
-  "variacao_dia_pct": 0.56,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 241490000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 16.25,
+  "variacao_dia_pct": 1.12,
+  "volume": 9574700,
+  "linhas": 1250
  },
  {
   "acao": "SMFT3",
-  "liquidez": 230001000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 20.05,
-  "variacao_dia_pct": 4.97,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 227915000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 19.66,
+  "variacao_dia_pct": -1.95,
+  "volume": 5199600,
+  "linhas": 1250
  },
  {
   "acao": "VIVT3",
-  "liquidez": 223641000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 35.88,
-  "variacao_dia_pct": 1.64,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "CYRE3",
-  "liquidez": 216334000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 20.24,
-  "variacao_dia_pct": 1.5,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "ALOS3",
-  "liquidez": 214551000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 27.21,
-  "variacao_dia_pct": 0.15,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 223775000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 35.89,
+  "variacao_dia_pct": 0.03,
+  "volume": 3675700,
+  "linhas": 1250
  },
  {
   "acao": "BBDC3",
-  "liquidez": 211000000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 13.06,
-  "variacao_dia_pct": 1.16,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 217458000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 12.94,
+  "variacao_dia_pct": -0.92,
+  "volume": 28041100,
+  "linhas": 1250
+ },
+ {
+  "acao": "CYRE3",
+  "liquidez": 211962000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 20.01,
+  "variacao_dia_pct": -1.14,
+  "volume": 3021800,
+  "linhas": 1250
+ },
+ {
+  "acao": "ALOS3",
+  "liquidez": 209753000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 26.98,
+  "variacao_dia_pct": -0.85,
+  "volume": 2940800,
+  "linhas": 1250
  },
  {
   "acao": "ISAE4",
-  "liquidez": 207002000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 26.27,
-  "variacao_dia_pct": 1.35,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 208870000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 25.94,
+  "variacao_dia_pct": -1.26,
+  "volume": 6010900,
+  "linhas": 1250
  },
  {
   "acao": "CMIG4",
-  "liquidez": 198253000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 11.32,
-  "variacao_dia_pct": 0.89,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 199382000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 11.04,
+  "variacao_dia_pct": -2.47,
+  "volume": 14429400,
+  "linhas": 1250
  },
  {
   "acao": "ASAI3",
-  "liquidez": 190533000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 10.36,
-  "variacao_dia_pct": -5.73,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "TOTS3",
-  "liquidez": 185543000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 31.8,
-  "variacao_dia_pct": 0.76,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "MULT3",
-  "liquidez": 184539000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 27.97,
-  "variacao_dia_pct": 1.27,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 190746000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 9.97,
+  "variacao_dia_pct": -3.76,
+  "volume": 20017500,
+  "linhas": 1250
  },
  {
   "acao": "TIMS3",
-  "liquidez": 184330000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 21.76,
-  "variacao_dia_pct": 1.4,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 183523000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 21.68,
+  "variacao_dia_pct": -0.37,
+  "volume": 2486800,
+  "linhas": 1250
+ },
+ {
+  "acao": "MULT3",
+  "liquidez": 181488000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 27.75,
+  "variacao_dia_pct": -0.79,
+  "volume": 2947600,
+  "linhas": 1250
+ },
+ {
+  "acao": "TOTS3",
+  "liquidez": 181328000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 31.41,
+  "variacao_dia_pct": -1.23,
+  "volume": 1944800,
+  "linhas": 1250
  },
  {
   "acao": "CXSE3",
-  "liquidez": 161355000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 18.8,
-  "variacao_dia_pct": 0.8,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 157495000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 18.62,
+  "variacao_dia_pct": -0.96,
+  "volume": 3689600,
+  "linhas": 1250
  },
  {
   "acao": "CSAN3",
-  "liquidez": 151875000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 3.29,
-  "variacao_dia_pct": 2.49,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 150779000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 3.14,
+  "variacao_dia_pct": -4.56,
+  "volume": 26191600,
+  "linhas": 1250
  },
  {
   "acao": "GOAU4",
-  "liquidez": 150698000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 11.02,
-  "variacao_dia_pct": 0.73,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 149424000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 11.01,
+  "variacao_dia_pct": -0.09,
+  "volume": 6613500,
+  "linhas": 1250
  },
  {
   "acao": "PSSA3",
-  "liquidez": 135583000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 40.22,
-  "variacao_dia_pct": 0.7,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 134602000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 40.07,
+  "variacao_dia_pct": -0.37,
+  "volume": 1222000,
+  "linhas": 1250
  },
  {
   "acao": "CURY3",
-  "liquidez": 135498000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 26.95,
-  "variacao_dia_pct": 1.62,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "AURA33",
-  "liquidez": 127909000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 125.36,
-  "variacao_dia_pct": -1.2,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 133061000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 26.45,
+  "variacao_dia_pct": -1.86,
+  "volume": 2209100,
+  "linhas": 1250
  },
  {
   "acao": "KLBN11",
-  "liquidez": 127573000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 13.81,
-  "variacao_dia_pct": 0.58,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 127348000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 13.54,
+  "variacao_dia_pct": -1.96,
+  "volume": 4641600,
+  "linhas": 1250
+ },
+ {
+  "acao": "AURA33",
+  "liquidez": 126389000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 126.4,
+  "variacao_dia_pct": 0.83,
+  "volume": 709029,
+  "linhas": 1250
  },
  {
   "acao": "DIRR3",
-  "liquidez": 123908000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 9.4,
-  "variacao_dia_pct": 0.64,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 122993000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 9.21,
+  "variacao_dia_pct": -2.02,
+  "volume": 11088700,
+  "linhas": 1250
  },
  {
   "acao": "FLRY3",
-  "liquidez": 119883000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 22.3,
-  "variacao_dia_pct": 2.15,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 118746000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 21.98,
+  "variacao_dia_pct": -1.43,
+  "volume": 3281800,
+  "linhas": 1250
  },
  {
   "acao": "IGTI11",
-  "liquidez": 119773000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 22.79,
-  "variacao_dia_pct": 0.22,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "SANB11",
-  "liquidez": 113459000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 26.4,
-  "variacao_dia_pct": 1.42,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 117755000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 22.53,
+  "variacao_dia_pct": -1.14,
+  "volume": 1372400,
+  "linhas": 1250
  },
  {
   "acao": "CEAB3",
-  "liquidez": 112920000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 8.1,
-  "variacao_dia_pct": 3.32,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 111890000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 7.9,
+  "variacao_dia_pct": -2.47,
+  "volume": 12308200,
+  "linhas": 1250
+ },
+ {
+  "acao": "SANB11",
+  "liquidez": 108662000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 26.98,
+  "variacao_dia_pct": 2.2,
+  "volume": 1282200,
+  "linhas": 1250
  },
  {
   "acao": "MOVI3",
-  "liquidez": 110272000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 6.16,
-  "variacao_dia_pct": 3.53,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 108597000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 6.3,
+  "variacao_dia_pct": 2.27,
+  "volume": 14892900,
+  "linhas": 1250
  },
  {
   "acao": "TEND3",
-  "liquidez": 108754000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 16.09,
-  "variacao_dia_pct": 1.84,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 107434000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 15.72,
+  "variacao_dia_pct": -2.3,
+  "volume": 1852100,
+  "linhas": 1250
  },
  {
   "acao": "ITUB3",
-  "liquidez": 107736000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 43.7,
-  "variacao_dia_pct": 2.56,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 107206000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 43.67,
+  "variacao_dia_pct": -0.07,
+  "volume": 2027800,
+  "linhas": 1250
  },
  {
   "acao": "MBRF3",
-  "liquidez": 106723000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 18.91,
-  "variacao_dia_pct": -0.05,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "SAUD3",
-  "liquidez": 102405000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 14.96,
-  "variacao_dia_pct": -2.22,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 105197000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 18.14,
+  "variacao_dia_pct": -4.07,
+  "volume": 6360600,
+  "linhas": 1250
  },
  {
   "acao": "COGN3",
-  "liquidez": 101969000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 1.77,
-  "variacao_dia_pct": 1.72,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 100409000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 1.73,
+  "variacao_dia_pct": -2.26,
+  "volume": 30332800,
+  "linhas": 1250
+ },
+ {
+  "acao": "SAUD3",
+  "liquidez": 100173000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 14.74,
+  "variacao_dia_pct": -1.47,
+  "volume": 3913800,
+  "linhas": 1250
  },
  {
   "acao": "MRVE3",
-  "liquidez": 101362000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 4.91,
-  "variacao_dia_pct": 2.94,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 99127300.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 4.66,
+  "variacao_dia_pct": -5.09,
+  "volume": 13521800,
+  "linhas": 1250
  },
  {
   "acao": "TAEE11",
-  "liquidez": 99559400.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 39.02,
-  "variacao_dia_pct": 1.75,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 99059700.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 38.87,
+  "variacao_dia_pct": -0.38,
+  "volume": 1416700,
+  "linhas": 1250
  },
  {
   "acao": "ECOR3",
-  "liquidez": 99273100.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 6.9,
-  "variacao_dia_pct": 2.99,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 93915800.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 6.8,
+  "variacao_dia_pct": -1.45,
+  "volume": 4088200,
+  "linhas": 1250
  },
  {
   "acao": "CSNA3",
-  "liquidez": 96118400.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 3.06,
-  "variacao_dia_pct": 10.47,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 93833700.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 2.96,
+  "variacao_dia_pct": -3.27,
+  "volume": 19855200,
+  "linhas": 1250
  },
  {
   "acao": "EGIE3",
-  "liquidez": 93462000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 26.22,
-  "variacao_dia_pct": 1.08,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 93759200.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 25.99,
+  "variacao_dia_pct": -0.88,
+  "volume": 2431300,
+  "linhas": 1250
  },
  {
   "acao": "CPFE3",
-  "liquidez": 91543300.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 42.33,
-  "variacao_dia_pct": 0.71,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "HYPE3",
-  "liquidez": 90651500.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 22.76,
-  "variacao_dia_pct": 0.13,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 91695700.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 41.76,
+  "variacao_dia_pct": -1.35,
+  "volume": 1500800,
+  "linhas": 1250
  },
  {
   "acao": "POMO4",
-  "liquidez": 90365200.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 3.09,
-  "variacao_dia_pct": 1.64,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 89394700.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 3.08,
+  "variacao_dia_pct": -0.32,
+  "volume": 13166200,
+  "linhas": 1250
+ },
+ {
+  "acao": "HYPE3",
+  "liquidez": 88986300.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 22.54,
+  "variacao_dia_pct": -0.97,
+  "volume": 1389100,
+  "linhas": 1250
  },
  {
   "acao": "BRAP4",
-  "liquidez": 90056400.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 15.09,
-  "variacao_dia_pct": 1.07,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "VAMO3",
-  "liquidez": 85709200.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 2.74,
-  "variacao_dia_pct": 3.01,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 87975400.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 14.82,
+  "variacao_dia_pct": -1.79,
+  "volume": 2311600,
+  "linhas": 1250
  },
  {
   "acao": "HAPV3",
-  "liquidez": 84487600.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 5.88,
-  "variacao_dia_pct": 4.44,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 84748300.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 5.36,
+  "variacao_dia_pct": -8.84,
+  "volume": 14641000,
+  "linhas": 1250
+ },
+ {
+  "acao": "VAMO3",
+  "liquidez": 84738000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 2.87,
+  "variacao_dia_pct": 4.74,
+  "volume": 28615900,
+  "linhas": 1250
  },
  {
   "acao": "VIVA3",
-  "liquidez": 79002700.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 14.44,
-  "variacao_dia_pct": 1.05,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 78568200.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 13.91,
+  "variacao_dia_pct": -3.67,
+  "volume": 3536500,
+  "linhas": 1250
  },
  {
   "acao": "USIM5",
-  "liquidez": 78930600.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 4.52,
-  "variacao_dia_pct": 0.67,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 77212300.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 4.56,
+  "variacao_dia_pct": 0.88,
+  "volume": 6167900,
+  "linhas": 1250
  },
  {
   "acao": "NATU3",
-  "liquidez": 77653700.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 4.13,
-  "variacao_dia_pct": -2.36,
-  "volume": 0,
-  "linhas": 373
+  "liquidez": 77193000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 4.04,
+  "variacao_dia_pct": -2.18,
+  "volume": 8764900,
+  "linhas": 374
  },
  {
   "acao": "ORVR3",
-  "liquidez": 71781100.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 18.43,
-  "variacao_dia_pct": -1.92,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "GGPS3",
-  "liquidez": 71461700.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 10.48,
-  "variacao_dia_pct": 1.95,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 70899800.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 18.15,
+  "variacao_dia_pct": -1.52,
+  "volume": 1779300,
+  "linhas": 1250
  },
  {
   "acao": "BEEF3",
-  "liquidez": 71333000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 3.86,
-  "variacao_dia_pct": -1.28,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 70440800.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 3.75,
+  "variacao_dia_pct": -2.85,
+  "volume": 9906400,
+  "linhas": 1250
+ },
+ {
+  "acao": "GGPS3",
+  "liquidez": 69308000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 10.64,
+  "variacao_dia_pct": 1.53,
+  "volume": 2815000,
+  "linhas": 1250
  },
  {
   "acao": "AZZA3",
-  "liquidez": 69109900.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 14.06,
-  "variacao_dia_pct": 1.15,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 67391700.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 13.85,
+  "variacao_dia_pct": -1.49,
+  "volume": 2286200,
+  "linhas": 1250
  },
  {
   "acao": "BRAV3",
-  "liquidez": 66366100.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 10.98,
-  "variacao_dia_pct": 4.57,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 65297500.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 10.94,
+  "variacao_dia_pct": -0.36,
+  "volume": 2499100,
+  "linhas": 1250
  },
  {
   "acao": "SAPR11",
-  "liquidez": 65284700.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 34.65,
-  "variacao_dia_pct": 2.09,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 65078000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 34.56,
+  "variacao_dia_pct": -0.26,
+  "volume": 1136200,
+  "linhas": 1250
  },
  {
   "acao": "EZTC3",
-  "liquidez": 56817500.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 9.55,
-  "variacao_dia_pct": 2.36,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 55899900.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 9.41,
+  "variacao_dia_pct": -1.47,
+  "volume": 1584200,
+  "linhas": 1250
  },
  {
   "acao": "ALUP11",
-  "liquidez": 55439300.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 33.61,
-  "variacao_dia_pct": 0.48,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 55357600.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 33.21,
+  "variacao_dia_pct": -1.19,
+  "volume": 1715000,
+  "linhas": 1250
  },
  {
   "acao": "AURE3",
-  "liquidez": 54840500.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 12.07,
-  "variacao_dia_pct": 1.6,
-  "volume": 0,
-  "linhas": 1183
+  "liquidez": 53503000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 12.02,
+  "variacao_dia_pct": -0.41,
+  "volume": 2745600,
+  "linhas": 1184
  },
  {
   "acao": "YDUQ3",
-  "liquidez": 52218100.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 10.1,
-  "variacao_dia_pct": 2.96,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "JHSF3",
-  "liquidez": 49988200.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 9.65,
-  "variacao_dia_pct": 1.69,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "SIMH3",
-  "liquidez": 49867800.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 5.39,
-  "variacao_dia_pct": 2.47,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 51918000.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 10.03,
+  "variacao_dia_pct": -0.69,
+  "volume": 3438800,
+  "linhas": 1250
  },
  {
   "acao": "IRBR3",
-  "liquidez": 49127000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 60.74,
-  "variacao_dia_pct": -2.17,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 49322800.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 59.28,
+  "variacao_dia_pct": -2.4,
+  "volume": 956900,
+  "linhas": 1250
+ },
+ {
+  "acao": "JHSF3",
+  "liquidez": 48908900.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 9.76,
+  "variacao_dia_pct": 1.14,
+  "volume": 2151100,
+  "linhas": 1250
+ },
+ {
+  "acao": "SIMH3",
+  "liquidez": 47698200.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 5.45,
+  "variacao_dia_pct": 1.11,
+  "volume": 3002700,
+  "linhas": 1250
  },
  {
   "acao": "SLCE3",
-  "liquidez": 43543100.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 17.21,
-  "variacao_dia_pct": -0.06,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "CBAV3",
-  "liquidez": 41435100.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 11.47,
-  "variacao_dia_pct": 0.0,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 43045800.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 16.93,
+  "variacao_dia_pct": -1.63,
+  "volume": 937300,
+  "linhas": 1250
  },
  {
   "acao": "PGMN3",
-  "liquidez": 41056000.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 2.79,
-  "variacao_dia_pct": 5.28,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 40334400.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 2.75,
+  "variacao_dia_pct": -1.43,
+  "volume": 10332900,
+  "linhas": 1250
+ },
+ {
+  "acao": "CBAV3",
+  "liquidez": 40286700.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 11.51,
+  "variacao_dia_pct": 0.35,
+  "volume": 1258900,
+  "linhas": 1250
  },
  {
   "acao": "MDNE3",
-  "liquidez": 38308200.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 16.51,
-  "variacao_dia_pct": 2.17,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 37427500.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 16.11,
+  "variacao_dia_pct": -2.42,
+  "volume": 854700,
+  "linhas": 1250
  },
  {
   "acao": "CMIN3",
-  "liquidez": 35607100.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 4.99,
-  "variacao_dia_pct": 1.84,
-  "volume": 0,
-  "linhas": 1249
- },
- {
-  "acao": "BRSR6",
-  "liquidez": 34563400.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 11.5,
-  "variacao_dia_pct": 1.32,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 35696300.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 4.81,
+  "variacao_dia_pct": -3.61,
+  "volume": 5410800,
+  "linhas": 1250
  },
  {
   "acao": "SMTO3",
-  "liquidez": 34516800.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 16.67,
-  "variacao_dia_pct": 3.73,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 34080800.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 16.43,
+  "variacao_dia_pct": -1.44,
+  "volume": 965200,
+  "linhas": 1250
+ },
+ {
+  "acao": "BRSR6",
+  "liquidez": 34027300.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 11.43,
+  "variacao_dia_pct": -0.61,
+  "volume": 745300,
+  "linhas": 1250
  },
  {
   "acao": "SBFG3",
-  "liquidez": 34476200.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 3.88,
-  "variacao_dia_pct": 1.04,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 33524200.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 3.8,
+  "variacao_dia_pct": -2.06,
+  "volume": 3585100,
+  "linhas": 1250
  },
  {
   "acao": "INTB3",
-  "liquidez": 32770600.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 16.12,
-  "variacao_dia_pct": 1.38,
-  "volume": 0,
-  "linhas": 1249
+  "liquidez": 32287900.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 15.83,
+  "variacao_dia_pct": -1.8,
+  "volume": 814000,
+  "linhas": 1250
  },
  {
   "acao": "PCAR3",
-  "liquidez": 30016600.0,
-  "ultimo_pregao": "2026-12-21",
-  "fechamento": 4.05,
-  "variacao_dia_pct": 0.25,
-  "volume": 0,
-  "linhas": 1248
+  "liquidez": 30353100.0,
+  "ultimo_pregao": "2026-12-22",
+  "fechamento": 3.82,
+  "variacao_dia_pct": -5.68,
+  "volume": 7472300,
+  "linhas": 1249
  }
 ]
