@@ -210,7 +210,20 @@
    }
   },
   "CEAB3": {
-   "ativos": [],
+   "ativos": [
+    {
+     "dir": "V",
+     "estado": "pendente",
+     "tipo": "CHoCH",
+     "score": 2,
+     "rr": 1.71,
+     "data": "2026-12-23",
+     "idade": 0,
+     "entrada": 7.57,
+     "stop": 7.96,
+     "alvo": 6.91
+    }
+   ],
    "stats": {
     "trades": 5,
     "acerto": 20.0,
@@ -389,7 +402,7 @@
      "score": 3,
      "rr": 1.85,
      "data": "2026-12-18",
-     "idade": 2,
+     "idade": 3,
      "entrada": 9.68,
      "stop": 9.92,
      "alvo": 9.24
@@ -564,7 +577,7 @@
      "score": 3,
      "rr": 2.17,
      "data": "2026-12-18",
-     "idade": 2,
+     "idade": 3,
      "entrada": 18.13,
      "stop": 19.17,
      "alvo": 15.88
@@ -785,20 +798,7 @@
    }
   },
   "SIMH3": {
-   "ativos": [
-    {
-     "dir": "V",
-     "estado": "pendente",
-     "tipo": "CHoCH",
-     "score": 3,
-     "rr": 1.9,
-     "data": "2026-12-17",
-     "idade": 3,
-     "entrada": 6.27,
-     "stop": 6.92,
-     "alvo": 5.04
-    }
-   ],
+   "ativos": [],
    "stats": {
     "trades": 3,
     "acerto": 0.0,
@@ -879,20 +879,7 @@
    }
   },
   "UGPA3": {
-   "ativos": [
-    {
-     "dir": "C",
-     "estado": "pendente",
-     "tipo": "CHoCH",
-     "score": 2,
-     "rr": 2.11,
-     "data": "2026-12-17",
-     "idade": 3,
-     "entrada": 31.03,
-     "stop": 30.33,
-     "alvo": 32.5
-    }
-   ],
+   "ativos": [],
    "stats": {
     "trades": 8,
     "acerto": 37.5,
