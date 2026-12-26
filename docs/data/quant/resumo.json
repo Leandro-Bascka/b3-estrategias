@@ -16,32 +16,32 @@
  },
  "global_": {
   "todos": {
-   "trades": 305,
-   "acerto": 44.6,
+   "trades": 302,
+   "acerto": 44.7,
    "r_medio": 0.08,
-   "r_total": 24.3,
-   "ret_medio": 0.34
+   "r_total": 24.1,
+   "ret_medio": 0.36
   },
   "treino": {
-   "trades": 225,
-   "acerto": 42.2,
+   "trades": 223,
+   "acerto": 42.6,
    "r_medio": 0.01,
-   "r_total": 1.8,
-   "ret_medio": 0.17
+   "r_total": 3.3,
+   "ret_medio": 0.21
   },
   "teste": {
-   "trades": 80,
-   "acerto": 51.2,
-   "r_medio": 0.28,
-   "r_total": 22.5,
-   "ret_medio": 0.83
+   "trades": 79,
+   "acerto": 50.6,
+   "r_medio": 0.26,
+   "r_total": 20.8,
+   "ret_medio": 0.78
   },
   "quant": {
-   "trades": 80,
-   "acerto": 51.2,
-   "r_medio": 0.28,
-   "r_total": 22.5,
-   "ret_medio": 0.83
+   "trades": 79,
+   "acerto": 50.6,
+   "r_medio": 0.26,
+   "r_total": 20.8,
+   "ret_medio": 0.78
   }
  },
  "por_acao": {
@@ -68,11 +68,11 @@
   "ITUB4": {
    "ativos": [],
    "stats": {
-    "trades": 2,
+    "trades": 1,
     "acerto": 100.0,
-    "r_medio": 1.05,
-    "r_total": 2.1,
-    "ret_medio": 2.73
+    "r_medio": 0.36,
+    "r_total": 0.4,
+    "ret_medio": 1.13
    }
   },
   "BPAC11": {
@@ -357,7 +357,7 @@
     "acerto": 66.7,
     "r_medio": 0.89,
     "r_total": 2.7,
-    "ret_medio": 3.02
+    "ret_medio": 2.98
    }
   },
   "MOTV3": {
