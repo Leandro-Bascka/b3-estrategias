@@ -19,16 +19,16 @@
  },
  "global_": {
   "todos": {
-   "trades": 624,
-   "acerto": 24.8,
+   "trades": 623,
+   "acerto": 24.9,
    "r_medio": 0.04,
-   "r_total": 26.9
+   "r_total": 27.9
   },
   "score2": {
-   "trades": 624,
-   "acerto": 24.8,
+   "trades": 623,
+   "acerto": 24.9,
    "r_medio": 0.04,
-   "r_total": 26.9
+   "r_total": 27.9
   },
   "score3": {
    "trades": 366,
@@ -472,10 +472,10 @@
   "IGTI11": {
    "ativos": [],
    "stats": {
-    "trades": 9,
-    "acerto": 22.2,
-    "r_medio": -0.1,
-    "r_total": -0.9
+    "trades": 8,
+    "acerto": 25.0,
+    "r_medio": 0.01,
+    "r_total": 0.1
    }
   },
   "INTB3": {

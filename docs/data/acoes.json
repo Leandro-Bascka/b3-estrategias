@@ -6,7 +6,7 @@
   "fechamento": 41.04,
   "variacao_dia_pct": 0.59,
   "volume": 60525800,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "VALE3",
@@ -15,7 +15,7 @@
   "fechamento": 55.1,
   "variacao_dia_pct": 0.29,
   "volume": 8432600,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "ITUB4",
@@ -24,7 +24,7 @@
   "fechamento": 39.23,
   "variacao_dia_pct": 0.95,
   "volume": 14548500,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "BPAC11",
@@ -33,7 +33,7 @@
   "fechamento": 54.89,
   "variacao_dia_pct": 1.18,
   "volume": 6150500,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "BBDC4",
@@ -42,7 +42,7 @@
   "fechamento": 14.22,
   "variacao_dia_pct": 1.14,
   "volume": 50245300,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "BBAS3",
@@ -51,7 +51,7 @@
   "fechamento": 14.44,
   "variacao_dia_pct": -0.41,
   "volume": 24785700,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "B3SA3",
@@ -60,7 +60,7 @@
   "fechamento": 15.35,
   "variacao_dia_pct": 0.26,
   "volume": 34792000,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "AXIA3",
@@ -69,7 +69,7 @@
   "fechamento": 49.85,
   "variacao_dia_pct": 1.53,
   "volume": 11464600,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "EMBJ3",
@@ -78,7 +78,7 @@
   "fechamento": 115.47,
   "variacao_dia_pct": 3.42,
   "volume": 5461900,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "PETR3",
@@ -87,7 +87,7 @@
   "fechamento": 46.35,
   "variacao_dia_pct": 0.22,
   "volume": 5649800,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "SBSP3",
@@ -96,7 +96,7 @@
   "fechamento": 27.57,
   "variacao_dia_pct": 0.62,
   "volume": 6569700,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "ABEV3",
@@ -105,7 +105,7 @@
   "fechamento": 14.99,
   "variacao_dia_pct": 0.67,
   "volume": 22002700,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "PRIO3",
@@ -114,7 +114,7 @@
   "fechamento": 56.53,
   "variacao_dia_pct": -0.39,
   "volume": 3115800,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "WEGE3",
@@ -123,7 +123,7 @@
   "fechamento": 47.09,
   "variacao_dia_pct": 0.34,
   "volume": 5091200,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "EQTL3",
@@ -132,7 +132,7 @@
   "fechamento": 34.98,
   "variacao_dia_pct": 0.17,
   "volume": 4838500,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "RENT3",
@@ -141,7 +141,7 @@
   "fechamento": 29.27,
   "variacao_dia_pct": 0.86,
   "volume": 13088100,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "SUZB3",
@@ -150,7 +150,7 @@
   "fechamento": 48.37,
   "variacao_dia_pct": 1.47,
   "volume": 2894500,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "MGLU3",
@@ -159,7 +159,7 @@
   "fechamento": 8.96,
   "variacao_dia_pct": 3.23,
   "volume": 28926900,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "VBBR3",
@@ -168,7 +168,7 @@
   "fechamento": 32.1,
   "variacao_dia_pct": 0.0,
   "volume": 28244200,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "ITSA4",
@@ -177,7 +177,7 @@
   "fechamento": 12.82,
   "variacao_dia_pct": 0.94,
   "volume": 13592600,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "CPLE3",
@@ -186,7 +186,7 @@
   "fechamento": 15.2,
   "variacao_dia_pct": 0.93,
   "volume": 6179400,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "CSMG3",
@@ -195,7 +195,7 @@
   "fechamento": 57.66,
   "variacao_dia_pct": -4.62,
   "volume": 4034200,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "UGPA3",
@@ -204,7 +204,7 @@
   "fechamento": 31.72,
   "variacao_dia_pct": -1.73,
   "volume": 3881500,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "ENEV3",
@@ -213,7 +213,7 @@
   "fechamento": 27.06,
   "variacao_dia_pct": -0.11,
   "volume": 4069800,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "GGBR4",
@@ -222,7 +222,7 @@
   "fechamento": 24.74,
   "variacao_dia_pct": 0.77,
   "volume": 4246500,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "MOTV3",
@@ -231,7 +231,7 @@
   "fechamento": 15.86,
   "variacao_dia_pct": 2.19,
   "volume": 18936100,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "RDOR3",
@@ -240,7 +240,7 @@
   "fechamento": 36.64,
   "variacao_dia_pct": 0.77,
   "volume": 4503400,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "BBSE3",
@@ -249,7 +249,7 @@
   "fechamento": 36.26,
   "variacao_dia_pct": 1.23,
   "volume": 2295700,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "LREN3",
@@ -258,7 +258,7 @@
   "fechamento": 8.62,
   "variacao_dia_pct": -2.05,
   "volume": 14798200,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "ENGI11",
@@ -267,7 +267,7 @@
   "fechamento": 49.94,
   "variacao_dia_pct": 0.52,
   "volume": 1629100,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "RAIL3",
@@ -276,7 +276,7 @@
   "fechamento": 15.83,
   "variacao_dia_pct": 0.96,
   "volume": 14754000,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "RADL3",
@@ -285,7 +285,7 @@
   "fechamento": 16.03,
   "variacao_dia_pct": -1.35,
   "volume": 7920900,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "SMFT3",
@@ -294,7 +294,7 @@
   "fechamento": 19.87,
   "variacao_dia_pct": 1.07,
   "volume": 4870700,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "VIVT3",
@@ -303,7 +303,7 @@
   "fechamento": 36.1,
   "variacao_dia_pct": 0.59,
   "volume": 1752200,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "BBDC3",
@@ -312,7 +312,7 @@
   "fechamento": 13.07,
   "variacao_dia_pct": 1.0,
   "volume": 5494300,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "ISAE4",
@@ -321,7 +321,7 @@
   "fechamento": 25.9,
   "variacao_dia_pct": -0.15,
   "volume": 4031400,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "ALOS3",
@@ -330,7 +330,7 @@
   "fechamento": 27.25,
   "variacao_dia_pct": 1.0,
   "volume": 2471800,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "CYRE3",
@@ -339,7 +339,7 @@
   "fechamento": 20.33,
   "variacao_dia_pct": 1.6,
   "volume": 2963300,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "CMIG4",
@@ -348,7 +348,7 @@
   "fechamento": 10.87,
   "variacao_dia_pct": -1.54,
   "volume": 5997300,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "ASAI3",
@@ -357,7 +357,7 @@
   "fechamento": 9.86,
   "variacao_dia_pct": -1.1,
   "volume": 35481200,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "TIMS3",
@@ -366,7 +366,7 @@
   "fechamento": 21.83,
   "variacao_dia_pct": 0.69,
   "volume": 1517500,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "MULT3",
@@ -375,7 +375,7 @@
   "fechamento": 28.16,
   "variacao_dia_pct": 1.48,
   "volume": 4924600,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "TOTS3",
@@ -384,7 +384,7 @@
   "fechamento": 31.09,
   "variacao_dia_pct": -1.02,
   "volume": 3850700,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "CXSE3",
@@ -393,7 +393,7 @@
   "fechamento": 18.82,
   "variacao_dia_pct": 1.07,
   "volume": 2687400,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "GOAU4",
@@ -402,7 +402,7 @@
   "fechamento": 11.16,
   "variacao_dia_pct": 1.36,
   "volume": 4942500,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "CSAN3",
@@ -411,7 +411,7 @@
   "fechamento": 3.11,
   "variacao_dia_pct": -0.96,
   "volume": 16153900,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "PSSA3",
@@ -420,7 +420,7 @@
   "fechamento": 40.32,
   "variacao_dia_pct": 0.62,
   "volume": 1677600,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "CURY3",
@@ -429,7 +429,7 @@
   "fechamento": 26.75,
   "variacao_dia_pct": 1.13,
   "volume": 1981300,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "KLBN11",
@@ -438,7 +438,7 @@
   "fechamento": 14.06,
   "variacao_dia_pct": 3.84,
   "volume": 6540700,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "AURA33",
@@ -447,7 +447,7 @@
   "fechamento": 126.0,
   "variacao_dia_pct": -0.32,
   "volume": 620815,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "DIRR3",
@@ -456,7 +456,7 @@
   "fechamento": 9.38,
   "variacao_dia_pct": 1.85,
   "volume": 12808100,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "FLRY3",
@@ -465,7 +465,7 @@
   "fechamento": 21.87,
   "variacao_dia_pct": -0.5,
   "volume": 11419200,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "IGTI11",
@@ -474,7 +474,7 @@
   "fechamento": 22.94,
   "variacao_dia_pct": 1.82,
   "volume": 1193500,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "CEAB3",
@@ -483,7 +483,7 @@
   "fechamento": 7.0,
   "variacao_dia_pct": -11.39,
   "volume": 19619700,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "SANB11",
@@ -492,7 +492,7 @@
   "fechamento": 27.0,
   "variacao_dia_pct": 0.07,
   "volume": 2781400,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "MOVI3",
@@ -501,7 +501,7 @@
   "fechamento": 6.37,
   "variacao_dia_pct": 1.11,
   "volume": 23814900,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "ITUB3",
@@ -510,7 +510,7 @@
   "fechamento": 44.19,
   "variacao_dia_pct": 1.19,
   "volume": 693500,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "TEND3",
@@ -519,7 +519,7 @@
   "fechamento": 16.07,
   "variacao_dia_pct": 2.23,
   "volume": 2215000,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "MBRF3",
@@ -528,7 +528,7 @@
   "fechamento": 18.49,
   "variacao_dia_pct": 1.93,
   "volume": 3787500,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "COGN3",
@@ -537,7 +537,7 @@
   "fechamento": 1.71,
   "variacao_dia_pct": -1.16,
   "volume": 33872600,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "SAUD3",
@@ -546,7 +546,7 @@
   "fechamento": 14.75,
   "variacao_dia_pct": 0.07,
   "volume": 1719700,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "TAEE11",
@@ -555,7 +555,7 @@
   "fechamento": 38.96,
   "variacao_dia_pct": 0.23,
   "volume": 1656000,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "MRVE3",
@@ -564,7 +564,7 @@
   "fechamento": 4.73,
   "variacao_dia_pct": 1.5,
   "volume": 12030000,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "EGIE3",
@@ -573,7 +573,7 @@
   "fechamento": 26.19,
   "variacao_dia_pct": 0.77,
   "volume": 1095400,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "CPFE3",
@@ -582,7 +582,7 @@
   "fechamento": 42.28,
   "variacao_dia_pct": 1.25,
   "volume": 2258800,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "CSNA3",
@@ -591,7 +591,7 @@
   "fechamento": 2.97,
   "variacao_dia_pct": 0.34,
   "volume": 12978900,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "POMO4",
@@ -600,7 +600,7 @@
   "fechamento": 3.11,
   "variacao_dia_pct": 0.97,
   "volume": 27464800,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "ECOR3",
@@ -609,7 +609,7 @@
   "fechamento": 6.86,
   "variacao_dia_pct": 0.88,
   "volume": 3416100,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "HYPE3",
@@ -618,7 +618,7 @@
   "fechamento": 22.34,
   "variacao_dia_pct": -0.89,
   "volume": 2186200,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "BRAP4",
@@ -627,7 +627,7 @@
   "fechamento": 14.96,
   "variacao_dia_pct": 0.94,
   "volume": 1734000,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "HAPV3",
@@ -636,7 +636,7 @@
   "fechamento": 5.16,
   "variacao_dia_pct": -3.73,
   "volume": 12665100,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "VAMO3",
@@ -645,7 +645,7 @@
   "fechamento": 2.94,
   "variacao_dia_pct": 2.44,
   "volume": 25140300,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "VIVA3",
@@ -654,7 +654,7 @@
   "fechamento": 14.25,
   "variacao_dia_pct": 2.44,
   "volume": 3511100,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "USIM5",
@@ -663,7 +663,7 @@
   "fechamento": 4.57,
   "variacao_dia_pct": 0.22,
   "volume": 4780000,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "NATU3",
@@ -681,7 +681,7 @@
   "fechamento": 3.81,
   "variacao_dia_pct": 1.6,
   "volume": 5976600,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "ORVR3",
@@ -690,7 +690,7 @@
   "fechamento": 17.92,
   "variacao_dia_pct": -1.27,
   "volume": 1127900,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "AZZA3",
@@ -699,7 +699,7 @@
   "fechamento": 13.89,
   "variacao_dia_pct": 0.29,
   "volume": 1877700,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "GGPS3",
@@ -708,7 +708,7 @@
   "fechamento": 10.85,
   "variacao_dia_pct": 1.97,
   "volume": 4570400,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "SAPR11",
@@ -717,7 +717,7 @@
   "fechamento": 34.05,
   "variacao_dia_pct": -1.48,
   "volume": 941500,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "BRAV3",
@@ -726,7 +726,7 @@
   "fechamento": 10.75,
   "variacao_dia_pct": -1.74,
   "volume": 5165500,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "ALUP11",
@@ -735,7 +735,7 @@
   "fechamento": 32.64,
   "variacao_dia_pct": -1.72,
   "volume": 1226300,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "EZTC3",
@@ -744,7 +744,7 @@
   "fechamento": 9.53,
   "variacao_dia_pct": 1.28,
   "volume": 1522300,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "AURE3",
@@ -762,7 +762,7 @@
   "fechamento": 9.96,
   "variacao_dia_pct": -0.7,
   "volume": 1980400,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "IRBR3",
@@ -771,7 +771,7 @@
   "fechamento": 58.35,
   "variacao_dia_pct": -1.57,
   "volume": 1233800,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "JHSF3",
@@ -780,7 +780,7 @@
   "fechamento": 9.74,
   "variacao_dia_pct": -0.2,
   "volume": 3397700,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "SIMH3",
@@ -789,7 +789,7 @@
   "fechamento": 5.69,
   "variacao_dia_pct": 4.4,
   "volume": 3740400,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "SLCE3",
@@ -798,7 +798,7 @@
   "fechamento": 17.1,
   "variacao_dia_pct": 1.0,
   "volume": 750200,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "CBAV3",
@@ -807,7 +807,7 @@
   "fechamento": 11.48,
   "variacao_dia_pct": -0.26,
   "volume": 2870200,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "PGMN3",
@@ -816,7 +816,7 @@
   "fechamento": 2.4,
   "variacao_dia_pct": -11.74,
   "volume": 10405400,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "BRSR6",
@@ -825,7 +825,7 @@
   "fechamento": 12.09,
   "variacao_dia_pct": 5.77,
   "volume": 19308200,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "MDNE3",
@@ -834,7 +834,7 @@
   "fechamento": 16.19,
   "variacao_dia_pct": 0.5,
   "volume": 879500,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "CMIN3",
@@ -843,7 +843,7 @@
   "fechamento": 4.84,
   "variacao_dia_pct": 0.62,
   "volume": 3901100,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "SMTO3",
@@ -852,7 +852,7 @@
   "fechamento": 16.7,
   "variacao_dia_pct": 1.64,
   "volume": 910700,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "INTB3",
@@ -861,7 +861,7 @@
   "fechamento": 15.8,
   "variacao_dia_pct": -0.19,
   "volume": 3019900,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "SBFG3",
@@ -870,7 +870,7 @@
   "fechamento": 3.74,
   "variacao_dia_pct": -1.58,
   "volume": 4182800,
-  "linhas": 1251
+  "linhas": 1248
  },
  {
   "acao": "PCAR3",
@@ -879,6 +879,6 @@
   "fechamento": 3.83,
   "variacao_dia_pct": 0.26,
   "volume": 14414300,
-  "linhas": 1250
+  "linhas": 1248
  }
 ]
