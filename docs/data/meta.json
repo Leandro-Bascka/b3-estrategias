@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-26 16:17",
+ "atualizado_em": "2026-12-29 00:51",
  "ativos": 98,
  "falhas": [
   "AXIA7",
   "PASS3"
  ],
- "modo": "completo"
+ "modo": "incremental"
 }
