@@ -19,22 +19,22 @@
  },
  "global_": {
   "todos": {
-   "trades": 623,
+   "trades": 630,
    "acerto": 24.9,
-   "r_medio": 0.04,
-   "r_total": 27.9
+   "r_medio": -0.09,
+   "r_total": -58.9
   },
   "score2": {
-   "trades": 623,
+   "trades": 630,
    "acerto": 24.9,
-   "r_medio": 0.04,
-   "r_total": 27.9
+   "r_medio": -0.09,
+   "r_total": -58.9
   },
   "score3": {
-   "trades": 366,
-   "acerto": 24.6,
-   "r_medio": 0.12,
-   "r_total": 42.6
+   "trades": 372,
+   "acerto": 24.7,
+   "r_medio": -0.07,
+   "r_total": -27.6
   }
  },
  "por_acao": {
@@ -95,10 +95,10 @@
   "AXIA3": {
    "ativos": [],
    "stats": {
-    "trades": 1,
-    "acerto": 100.0,
-    "r_medio": 4.62,
-    "r_total": 4.6
+    "trades": 2,
+    "acerto": 50.0,
+    "r_medio": -22.24,
+    "r_total": -44.5
    }
   },
   "AZZA3": {
@@ -216,12 +216,12 @@
      "estado": "pendente",
      "tipo": "CHoCH",
      "score": 2,
-     "rr": 1.71,
+     "rr": 19.64,
      "data": "2026-12-23",
-     "idade": 0,
+     "idade": 2,
      "entrada": 7.57,
      "stop": 7.96,
-     "alvo": 6.91
+     "alvo": 0.0
     }
    ],
    "stats": {
@@ -232,7 +232,20 @@
    }
   },
   "CMIG4": {
-   "ativos": [],
+   "ativos": [
+    {
+     "dir": "V",
+     "estado": "pendente",
+     "tipo": "CHoCH",
+     "score": 3,
+     "rr": 50.75,
+     "data": "2026-12-28",
+     "idade": 1,
+     "entrada": 11.22,
+     "stop": 11.44,
+     "alvo": 0.0
+    }
+   ],
    "stats": {
     "trades": 11,
     "acerto": 0.0,
@@ -243,10 +256,10 @@
   "CMIN3": {
    "ativos": [],
    "stats": {
-    "trades": 9,
-    "acerto": 44.4,
-    "r_medio": 0.63,
-    "r_total": 5.7
+    "trades": 10,
+    "acerto": 40.0,
+    "r_medio": -1.09,
+    "r_total": -10.9
    }
   },
   "COGN3": {
@@ -324,10 +337,10 @@
   "CYRE3": {
    "ativos": [],
    "stats": {
-    "trades": 5,
-    "acerto": 20.0,
-    "r_medio": 0.19,
-    "r_total": 0.9
+    "trades": 6,
+    "acerto": 16.7,
+    "r_medio": -2.62,
+    "r_total": -15.7
    }
   },
   "DIRR3": {
@@ -394,25 +407,12 @@
    }
   },
   "EZTC3": {
-   "ativos": [
-    {
-     "dir": "V",
-     "estado": "pendente",
-     "tipo": "CHoCH",
-     "score": 3,
-     "rr": 1.85,
-     "data": "2026-12-18",
-     "idade": 3,
-     "entrada": 9.68,
-     "stop": 9.92,
-     "alvo": 9.24
-    }
-   ],
+   "ativos": [],
    "stats": {
-    "trades": 6,
-    "acerto": 16.7,
-    "r_medio": 0.15,
-    "r_total": 0.9
+    "trades": 7,
+    "acerto": 14.3,
+    "r_medio": -3.13,
+    "r_total": -21.9
    }
   },
   "FLRY3": {
@@ -490,10 +490,10 @@
   "IRBR3": {
    "ativos": [],
    "stats": {
-    "trades": 8,
-    "acerto": 12.5,
-    "r_medio": -0.35,
-    "r_total": -2.8
+    "trades": 9,
+    "acerto": 22.2,
+    "r_medio": 1.37,
+    "r_total": 12.3
    }
   },
   "ISAE4": {
@@ -569,20 +569,7 @@
    }
   },
   "MDNE3": {
-   "ativos": [
-    {
-     "dir": "V",
-     "estado": "pendente",
-     "tipo": "CHoCH",
-     "score": 3,
-     "rr": 2.17,
-     "data": "2026-12-18",
-     "idade": 3,
-     "entrada": 18.13,
-     "stop": 19.17,
-     "alvo": 15.88
-    }
-   ],
+   "ativos": [],
    "stats": {
     "trades": 7,
     "acerto": 14.3,
@@ -591,7 +578,20 @@
    }
   },
   "MGLU3": {
-   "ativos": [],
+   "ativos": [
+    {
+     "dir": "V",
+     "estado": "pendente",
+     "tipo": "CHoCH",
+     "score": 2,
+     "rr": 4.37,
+     "data": "2026-12-29",
+     "idade": 0,
+     "entrada": 8.27,
+     "stop": 10.16,
+     "alvo": 0.0
+    }
+   ],
    "stats": {
     "trades": 5,
     "acerto": 40.0,
@@ -611,19 +611,19 @@
   "MOVI3": {
    "ativos": [],
    "stats": {
-    "trades": 3,
-    "acerto": 66.7,
-    "r_medio": 0.99,
-    "r_total": 3.0
+    "trades": 4,
+    "acerto": 75.0,
+    "r_medio": 4.32,
+    "r_total": 17.3
    }
   },
   "MRVE3": {
    "ativos": [],
    "stats": {
-    "trades": 10,
-    "acerto": 20.0,
-    "r_medio": -0.07,
-    "r_total": -0.7
+    "trades": 11,
+    "acerto": 18.2,
+    "r_medio": -1.07,
+    "r_total": -11.8
    }
   },
   "MULT3": {
